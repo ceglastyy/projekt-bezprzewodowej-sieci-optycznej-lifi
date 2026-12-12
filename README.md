@@ -2,8 +2,9 @@
 
 Projekt grupowy realizowany w ramach przedmiotu **Media Transmisyjne 2**.
 
-> **Autorzy:** `@ceglastyy` *(+ członkowie zespołu do uzupełnienia)*  
-> **Uczelnia / Grupa:** *(do uzupełnienia)*
+> **Autorzy:** Bartosz Cegielski (`@ceglastyy`), Dominik Bawół, Miłosz Łyszkiewicz  
+> **Uczelnia:** Politechnika Wrocławska  
+> **Przedmiot:** Media Transmisyjne 2
 
 ---
 
