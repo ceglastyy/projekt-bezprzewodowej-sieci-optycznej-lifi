@@ -49,7 +49,7 @@ flowchart LR
 ## Harmonogram realizacji
 
 - [x] **Etap 0:** Audyt dokumentacji, weryfikacja faktury, korekta schematów i utworzenie repozytorium projektu
-- [ ] **Etap 1:** Przygotowanie środowiska `STM32CubeIDE` i test samych płytek `NUCLEO-F401RE` (USB Mini-B, Virtual COM, dioda `LD2`)
+- [x] **Etap 1:** Przygotowanie środowiska `STM32CubeIDE` + `STM32CubeMX`, test płytki `NUCLEO-F401RE` i wygenerowanie czystych projektów TX/RX
 - [ ] **Etap 2:** Budowa i uruchomienie modułu Nadajnika (TX) na płytce stykowej #1
 - [ ] **Etap 3:** Budowa i kalibracja modułu Odbiornika (RX) na płytce stykowej #2
 - [ ] **Etap 4:** Pierwsza bezprzewodowa transmisja tekstu przez światło (`USART1` 9600 bps)

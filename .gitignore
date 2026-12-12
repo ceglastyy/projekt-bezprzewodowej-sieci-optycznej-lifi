@@ -6,6 +6,7 @@ Release/
 build/
 .metadata/
 .settings/
+.osx.project
 *.o
 *.d
 *.su
