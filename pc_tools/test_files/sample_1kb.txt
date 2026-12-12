@@ -1,0 +1,16 @@
+=== LI-FI TEST FILE (1024 B) | MEDIA TRANSMISYJNE 2 | STM32 ===
+01: ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 01234
+02: 56789!@#$%^&*()-_=+[]{}|;:,.<>?/ Projekt sieci Li-Fi STM32!
+03: Test bitow naprzemiennych: UUUUUUUUUU 5555555555 UUUUUUUUUU
+04: Test ciagow zer i jedynek: 0000000000 ~~~~~~~~~~ AAAAAAAAAA
+05: Modulacja OOK (On-Off Keying) przez LED Cree C503B-WAN 15st
+06: Odbiornik: fotodioda Vishay BPW34 + komparator TI LM393P 5V
+07: Mikrokontroler: STMicroelectronics NUCLEO-F401RE USART1 8N1
+08: Zestaw testowy 08: 0123456789 ABCDEFGHIJKLMNOPQRSTUVWXYZ 08
+09: Zestaw testowy 09: abcdefghijklmnopqrstuvwxyz 9876543210 09
+10: Zestaw testowy 10: UUUUUUUUUU 5555555555 aaaaaaaaaa ZZZZZZZ
+11: Zestaw testowy 11: The quick brown fox jumps over lazy dog.
+12: Zestaw testowy 12: 11223344556677889900 AABBCCDDEEFFGGHHIIJ
+13: Zestaw testowy 13: !@#%&*()_+-=[]{};:',.<>/? 01010101010101
+14: Zestaw testowy 14: Sprawdzenie stabilnosci zegara UART TX!!
+15: === KONIEC PLIKU TESTOWEGO LI-FI (1024 BAJTY) === 012345678

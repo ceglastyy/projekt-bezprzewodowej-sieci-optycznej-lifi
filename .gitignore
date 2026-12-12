@@ -1,0 +1,52 @@
+# ==========================================
+# STM32CubeIDE / Eclipse build & workspace
+# ==========================================
+Debug/
+Release/
+build/
+.metadata/
+.settings/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.launch
+*.tmp
+
+# ==========================================
+# Python (pc_tools)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ==========================================
+# OS & Editors (macOS / Windows / Linux)
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ==========================================
+# Temporary received test files
+# ==========================================
+measurements/raw_dumps/
+*.received

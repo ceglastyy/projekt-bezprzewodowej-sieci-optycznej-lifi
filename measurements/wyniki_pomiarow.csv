@@ -1,0 +1,11 @@
+nr_proby,data,odleglosc_cm,baudrate_bps,oswietlenie_tla,rezystor_RL_ohm,histereza_1M,rozmiar_pliku_B,odebrano_B,bledne_bajty,bledne_bity,BER,czas_transferu_s,przepustowosc_B_s,uwagi
+1,,10,9600,pokojowe,100k,nie,1024,,,,,,,,
+2,,20,9600,pokojowe,100k,nie,1024,,,,,,,,
+3,,30,9600,pokojowe,100k,nie,1024,,,,,,,,
+4,,40,9600,pokojowe,100k,nie,1024,,,,,,,,
+5,,50,9600,pokojowe,100k,nie,1024,,,,,,,,
+6,,20,2400,pokojowe,100k,nie,1024,,,,,,,,
+7,,20,19200,pokojowe,100k,nie,1024,,,,,,,,
+8,,50,2400,pokojowe,100k,nie,1024,,,,,,,,
+9,,30,9600,ciemno,100k,nie,1024,,,,,,,,
+10,,30,9600,jasne_lampy,100k,nie,1024,,,,,,,,
